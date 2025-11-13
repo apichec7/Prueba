@@ -1,0 +1,28 @@
+.tickets-page {
+  display: flex;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.tickets-container {
+  flex-grow: 1;
+  padding: 2rem;
+  margin-left: 250px; /* espacio para la navbar lateral */
+}
+
+h2 {
+  font-weight: 600;
+  color: #333;
+}
+
+.acciones {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.tabla-container {
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
